@@ -1,0 +1,1064 @@
+COMPUTE! GAZETTE TOC (TABLE OF CONTENTS) SUMMARY CATALOG - BY XIPHOD
+V0.2 UPDATED 2026_JUL_20
+https://github.com/voidstar78/GC_TOC_SUM_CAT
+
+  ____ ___  __  __ ____  _   _ _____ _____ _ _     
+ / ___/ _ \|  \/  |  _ \| | | |_   _| ____| ( )___ 
+| |  | | | | |\/| | |_) | | | | | | |  _| | |// __|
+| |__| |_| | |  | |  __/| |_| | | | | |___|_| \__ \
+ \____\___/|_|  |_|_|____\___/__|_|_|_____(_) |___/
+ / ___|  / \   |__  / ____|_   _|_   _| ____|      
+| |  _  / _ \    / /|  _|   | |   | | |  _|        
+| |_| |/ ___ \  / /_| |___  | |   | | | |___       
+ \____/_/   \_\/____|_____| |_|   |_| |_____|      
+
+Official Magazine site: computesgazette.com
+
+** INTRODUCTION **
+
+This is my own independently maintained unofficial summary of the 
+Table of Contents of the new (as of 2025) COMPUTE!'s GAZETTE magazine.
+
+This is put together from the hard-copy issues that I receive.  As per the 
+nature of print, mistakes are "forever."  So I take some liberty at correcting 
+or clarifying things as I spot them.
+
+* (asterisks) is used to annotate instances of changes / corrections made from
+the original print release of the issue.
+
+The format is intended as an old-fashion GameFaqs.com text-file game guide,
+meaning pre-JSON and a bit scattered (and possibly inconsistent).
+
+I wanted to keep the article listing concise, so those unfamiliar with issues
+can get an idea of the content and see if any particular issue appeals to them.  
+Or those who are familiar can have a catalog to consult and refer back to 
+older issues.
+
+CG TOC SUM CAT: Table of Contents Summary Catalog
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 JUNE (VOL. 2, ISSUE 6)
+
+COVER: BIL HERD'S MASTERPIECE
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+In Memoriam: Honoring Steven Carl Schnedler* 1948-2026 | AUTHOR: Gazette Staff (pg 06)
+Bil Herd's Masterpiece: The C128 at 40 and What's Next | AUTHOR: Edwin Nagle (pg 07)
+Pixelated Sexiness: The Rise of Adult Gaming on the C64 | AUTHOR: Jerry Bonner (pg 16)
+
+Hardware
+Soldering On: Tindie Marketplace Gets an Upgrade | AUTHOR: Joe Ochwat (pg 19)
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 25)
+  project: HYDRON
+  double BABOON ninja
+  ghosts n' goblins
+  joan of arc
+  super storm buster
+Ormanauta: From the Amiga to the Neo Geo | AUTHOR: David Simmons (pg 32)
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 35)
+  penguin tower (1994)
+  penguin tower V2 (2000)
+  penguin tower PC (1997)
+Yeti Mountain: A Genre-mixing C64 mystery adventure review | AUTHOR: Andrew Fisher (pg 38)
+Zool on the Amiga: Welcome to the Nth Dimension | AUTHOR: Andrew Fisher (pg 40)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 43)
+COMPUTE!'s GEOS Column: Ultimate GEOS Part III | AUTHOR: Bruce Thomas (pg 44)
+Dialed Back: Welcome Back - Your Last Call was 40 Years Ago | AUTHOR: Rob Sherman (pg 47)
+  bbs.fleethq.org:23
+  pcbbs.ddns.net:6500
+  eaglewing1962.freeddns.org:6400
+  ataribbs.ddns.net:6502
+  southernamis.ddns.net:23
+COMPUTE!'s Content Corner: Ep. 9: Advent of Computing | AUTHOR: Brian P. Cox (pg 51)
+INSIGHT: Atari: Atari News, Products, and Programming | AUTHOR: Jerry White and John Zielke (pg 54)
+COMPUTE!'s FujiNet Report: Writing Network Aware Dev Tools | AUTHOR: Thomas Cherryhomes (pg 60)
+MEGA65 Digest: Robot finds Kitten Part III | AUTHOR: Dan Sanderson (pg 70)
+Tandy Land: News, Events, and Products | AUTHOR: Ian Mavric (pg 75)
+What Disk Drive is That? Ian Explores TRS-80 Disk Drives | AUTHOR: Ian Mavric (pg 76)
+
+Financial Cookbook v7: A Whole Pantry of Money Math on the C64 | AUTHOR: John Byrne (pg 81)
+Programming  (See Type-In Program Listings pages 82–89)
+SLIDERS.BAS: Player-Missile Graphics Demo for the Atari | AUTHOR: Jerry White (pg 82)
+USA250.BAS: A 250th Birthday Celebration for the USA | AUTHOR: Dr. Viktor Becher (pg 83)
+CLOCK.BAS: Programming a Clock on the Atari 8-Bit | AUTHOR: John Zielke (pg 84)
+Financial Cookbook: A Type-In Financial Toolkit | AUTHOR: John Byrne (pg 84)
+Micro Missions: BASIC Programming Challenges | AUTHOR: Marlon Schmitt (pg 90*)
+
+Community
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 91*)
+
+
+BACK COVER:
+PCBWay Your Single Source for Circuit Excellence (www.pcbway.com)
+
+
+ADS AND INFO:
+BASIC is Back.  'C' for Yourself.  Commodore 64C Ultimate (inside front cover)
+Help Preserve Gaming History: Games That Weren't  https://www.gamesthatwerent.com   (pg37)
+FutureVision Research (FVResearch.com/compute) (pg42)
+Retro Chip Tester Professional  (americanretro.shop) (pg53)
+ataribasics.com  (pg55)
+A8PicoCart  (pg57)
+Apple ][ games (David H Schroeder, david@olympus.net)  (pg89)
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 MAY (VOL. 2, ISSUE 5)
+
+COVER: THEY PREDICTED THIS...
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+In Memoriam: Honoring Hedley Davis | AUTHOR: Gazette Staff (pg 06) 
+They Predicted This: How our 40 year old predictions turned out | AUTHOR: Gazette Staff (pg 07)
+Before the Mansion: The Forgotten Lucasfilm Game | AUTHOR: Jerry Bonner (pg 11)    (Labyrinth)
+
+Hardware
+Amiga Adventures: Featuring the Mysterious Parcerio II+ | AUTHOR: Joe Ochwat (pg 16)
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 23)
+Hazard Let Us Out: A New Game for the Commander X16 | AUTHOR: Andrew Fisher (pg 29)      (and on NES!)
+Quarx: A New Falling Block Classic for your Commodore | AUTHOR: Andrew Fisher (pg 33)
+Tower and Dragon: A New CBM Pet Dungeon Crawler | AUTHOR: Andrew Fisher (pg 35)
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 39)
+  Bomb Race (1988)
+  Tora Tora Tora (??)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 42)
+COMPUTE!'s GEOS Column: Ultimate GEOS Part III | AUTHOR: Bruce Thomas (pg 44)
+Dialed Back: The Atari BBS Written in BASIC | AUTHOR: Rob Sherman (pg 47)
+  bbs.fordserver.com:23
+  connect.serionbbs.com:23
+  bbs.digicombbs:2323
+  ataribbs.ddns.net:6502
+  southernamis.ddns.net:23
+COMPUTE!'s Podcast Corner: Ep. 8: Everything Amiga | AUTHOR: Brian P. Cox (pg 51)
+INSIGHT: Atari: Atari News and Welcome to John Zielke | AUTHOR: Jerry White and John Zielke (pg 54)  note pg55 correction: ataripodcast.com
+COMPUTE!'s FujiNet Report: The FujiNet Battleship Client | AUTHOR: Thomas Chmura (pg 59)
+MEGA65 Digest: Robot finds Kitten Part II | AUTHOR: Dan Sanderson (pg 67)
+Tandy Land: News, Events, and Products | AUTHOR: Ian Mavric (pg 74)
+The Tandy Model I: ...and it's Numerical Keypad | AUTHOR: Ian Mavric (pg 75)
+
+Programming (See Type-In Program Listings pages 83–88)
+Back to BASIC: Quick BASIC Programming Tutorials | AUTHOR: Gazette Staff (pg 78)
+PETSCII Life: Conway's Game of Life on the Commodore 64 | AUTHOR: Guy Lecky-Thompson (pg 79)
+A Snowball Duel: A Completed Micro Mission | AUTHOR: Dr. Viktor Becher (pg 81)
+Mapping the Professors Vault: A Completed Micro Mission | AUTHOR: Marlon Schmitt (pg 82)
+Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff* (pg 89)    (Mission 21 and 22)
+
+Community
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 90)
+Retro Events Calendar | AUTHOR: Gazette Staff (pg 91)    (schedule of VCF and other vintage computing related expo's)
+
+
+BACK COVER:
+PCBWay Your Single Source for Circuit Excellence (www.pcbway.com)
+
+
+ADS AND INFO:
+BASIC is Back.  C' for Yourself.  Commodore 64C Ultimate (inside front cover)
+Amigos: Everything Amiga (and Atari)  (pg22)      [ everythingamiga.com / Amigos Retro Gaming YouTube ]
+Help Preserve Gaming History: Games That Weren't  https://www.gamesthatwerent.com   (pg41)
+FutureVision Research (FVResearch.com/compute) (pg46)
+FutureVision Research (FVResearch.com/compute) (pg53)
+Retro Chip Tester Professional  (americanretro.shop) (pg53)
+ataribasics.com  (pg55)
+Apple ][ games (David H Schroeder, david@olympus.net)  (pg73)
+ANNOUNCEMENT: VCF Southwest May 29-31, Westin DFW Airport   www.vcfsw.org   (pg86)
+Calling All Coders  (pg88)
+
+
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 APRIL (VOL. 2, ISSUE 4)
+
+COVER: BASIC IS NOT DEAD
+
+First Bytes
+Editor’s Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+In Memoriam: Honoring Austin Nagle | AUTHOR: Edwin Nagle (pg 06)         (son of chief editor, who was soon to open the RETRO! shop)
+BASIC Is Not Dead: 40 Years On - Still Writing Games in BASIC | AUTHOR: Edwin Nagle (pg 07)
+The Game in the Box: Box Art vs Reality | AUTHOR: Jerry Bonner (pg 15)
+The Dawn Before the Trinity: 1974-1976 | AUTHOR: Steve Lewis (pg 20)
+
+Hardware
+Retro Community to the Rescue: Rehabilitating a C16 | AUTHOR: Joe Ochwat (pg 26)
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 32)
+  Twin Tigers Returns
+  Castlevania (for Sega Master System)
+  SlamSibs Infinite  [ Super Smash Bros tribute on C64 ]
+Jupiter Fracture: Making a C64 Classic | AUTHOR: David Simmons (pg 36)
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 40)
+  Cavey aka Caveman Capers (1992)
+  Micro League Baseball (newsletter)
+  TRAP (for Atari 8-bit)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 44)
+COMPUTE!'s GEOS Column: Modern Publishing in GEOS! | AUTHOR: Bruce Thomas (pg 46)
+Dialed Back: CBBS: The night the world logged in 48 years ago | AUTHOR: Rob Sherman (pg 49)
+  bbs.zxnext.uk:2323
+  cleftofdimensions.net:4354
+  retrolair.amigaretro.net:6800
+  ataribbs.ddns.net:6502
+  southernamis.ddns.net:23
+COMPUTE!'s Podcast Corner: Ep. 7*: The Retrobits Podcast | AUTHOR: Brian P. Cox (pg 53)       (digital TOC incorrectly had Ep. 5, but the article itself was titled correctly)
+
+Columns (continued)
+INSIGHT: Atari: Atari News and Welcome to John Zielke | AUTHOR: Jerry White and John Zielke (pg 56)
+COMPUTE!'s FujiNet Report: Cross Platform Development | AUTHOR: Thomas Cherryhomes (pg 58)
+MEGA65 Digest: Racing the Beam | AUTHOR: Dan Sanderson (pg 66)
+Tandy Land: News, Events, and Products | AUTHOR: Ian Mavric (pg 70)
+Upgrade the Color Computer: To Learn and Have Fun | AUTHOR: Ian Mavric (pg 71)
+
+Program Listings
+No type-in program listings this issue | AUTHOR: N/A (pg N/A)   (we are all grateful to have this issue at all, considering the recent tragedy of Austin)
+
+Community
+COMPUTE!'s Back to BASIC: BASIC Programming Tutorials | AUTHOR: Gazette Staff (pg 75)
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 76)   (Mission 19 and 20)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 77)
+
+
+SPECIAL NOTE:
+TOC ANNOUNCEMENT: COMPUTE! Publications, Inc. is now official copyright holder of the COMPUTE!'s Gazette 1979-1995 archive.
+This is per US Copyright Office and opens up reprints of past articles and program listings.   
+In James words: "We own our history now."
+
+
+BACK COVER:
+PCBWay Your Single Source for Circuit Excellence (www.pcbway.com)
+
+
+ADS AND INFO:
+Commodore: Your Childhood Just Levelled Up  (https://commodore.net) C64U  (inside front cover)
+ANNOUNCEMENT: 2026 BASIC 10-Liner - results in May  (pg14)  ( https://gkanold.wixsite.com/homeputerium ) 
+PROTOVISION Creating the Future   (www.protovision.games)  (pg14)
+VCF SW May 29-31, Westin DFW Airport   (www.vcfsw.org)  (pg19)
+Amigos: Everything Amiga (and Atari)  (pg31)      [ everythingamiga.com / Amigos Retro Gaming YouTube ]
+GTW: Games That Weren't Download Link  https://www.gamesthatwerent.com  (pg42)
+www.atarimania.com   (pg42)
+https://commodore.bombjack.org/commodore/geos/   (pg48)    (extensive GEOS archive)
+FutureVision Research (FVResearch.com/compute) (pg55)
+Retro Chip Tester Professional  (americanretro.shop) (pg55)
+ataribasics.com   (pg57)
+WIC64 WiFi Card (pg69)   [ americanretro.shop ]
+FutureVision Research (FVResearch.com/compute) (pg69)
+NVM National Videogame Museum (pg77)   www.nvmusa.org
+Vintage Computer Festivals  (vcfed.org)  (pg79)
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 MARCH (VOL. 2, ISSUE 3)
+
+COVER: ANARCHY IN THE UK Exploring Britain's Famous Micro Scene
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+Anarchy in the UK: Exploring Britain's Famous Micro Scene | AUTHOR: John Knight (pg 06)
+Send in the Clones: Taking a look at ZX Spectrum Clones | AUTHOR: Paulee Bow (pg 14)
+Dennis Caswell Interview: Creating Impossible Mission | AUTHOR: Jerry Bonner (pg 18)
+Commander X16: Four Ways to Play (With Machine Code) | AUTHOR: Steve Lewis and Mark "TheStranger" Reed (pg 21)
+In Memoriam: Honoring Robert Tinney | AUTHOR: Gazette Staff (pg 23)  (cover artist for past GAZETTE issues)
+
+Hardware
+64 Ultimate Utility Buttons: An easy way to control your C64U | AUTHOR: Joe Ochwat (pg 24)
+Penultimate: Everything your VIC-20 has been missing | AUTHOR: Joe Ochwat (pg 26)
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 31*)
+  Kaboomania (Atari 1200)
+  Bad Dudes vs DragonNinja
+  Tango Zero (Amiga OCS)
+  Wings of Fear 2
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 35)
+  Popeye V1 (1983)
+  Rockball (1983)
+  Stargate (1983)  [ sequel to Defender ]
+
+Columns
+Learn C64 BASIC Programming: The C64U on the Web | AUTHOR: Chris Garrett (pg 39)
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 47)
+COMPUTE!'s GEOS Column: Modern Publishing in GEOS! | AUTHOR: Bruce Thomas (pg 49)
+Dialed Back: CBBS: The night the world logged in 48 years ago | AUTHOR: Rob Sherman (pg 52)
+  x-bit.org:23230
+  ptbbs.ddns.net:8000
+  13th.hoyvision.com:6400
+  ataribbs.ddns.net:6502
+  southernamis.ddns.net:23
+
+Columns (continued)
+COMPUTE!'s Podcast Corner: Ep. 6: This Week in Retro | AUTHOR: Brian P. Cox (pg 56)
+The Atari Outpost: Word Guessing Game & Fun Sound Programs! | AUTHOR: Jerry White (pg 59)
+COMPUTE!'s FujiNet Report: A Battleship Server in Go | AUTHOR: Thomas Cherryhomes and Eric Carr (pg 64)
+MEGA65 Digest: Kernal of Truth | AUTHOR: Dan Sanderson (pg 74)
+Tandy Land: News, Events, and Products | AUTHOR: Ian Mavric (pg 80)
+FreHD: Hard Drive Emulator for TRS-80 | AUTHOR: Ian Mavric (pg 82)
+
+Program Listings
+Ultimate Word Search: An Online Word Game for the C64U | AUTHOR: Chris Garrett (pg 45)
+PUZZLE.BAS: A Fun Word Guessing Game for Atari 8-Bit | AUTHOR: Jerry White (pg 60)
+HILLBILLY.BAS: A Fun Song (Beverly Hillbillies) for Atari 8-Bit | AUTHOR: Jerry White (pg 61)
+Chopsticks: A remake of the classic schoolyard game for the C64 | AUTHOR: Edwin Nagle (pg 86)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 89)   (Mission 17 and 18)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 90)
+
+
+BACK COVER:
+PCBWay Your Single Source for Circuit Excellence (www.pcbway.com)
+
+
+ADS AND INFO:
+Commodore: Your Childhood Just Levelled Up  (https://commodore.net) C64U  (inside front cover)
+sonicstate.com   (pg17)
+0ldSkull Retro  (0ldskull-retro.com)   (pg25)
+Amigos: Everything Amiga  (pg25)      [ everythingamiga.com / Amigos Retro Gaming YouTube ]
+TFW8b.com  (pg30)   [ The Future Was 8-bit ]
+WIC64 WiFi Card (pg46)   [ americanretro.shop ]
+sonicstate.com  (pg51)  [ Sonicstate RETROCAST ]
+FutureVision Research (FVResearch.com/compute) (pg58)
+Retro Chip Tester Professional  (americanretro.shop) (pg58)
+Atari Repair Parts  (www.atarirepairparts.com)  (pg63)
+RETRO! COMPUTE store (pg73)   [ retroatx.com: planned opening in May, but ended up being cancelled due to a personal tragedy ]
+retrorewind.ca  (pg79)
+VCF Southwest May 29-31,  Westin DFW Airport,  www.vcfsw.org   (pg81)
+FutureVision Research (FVResearch.com/compute) (pg81)
+The 34th Annual "last" Chicago CoCoFest (April 24-25, 2026)  (pg85)
+the6502mug.com  (6502 Programmer's Reference Mug)  (pg88)
+NVM National Videogame Museum (pg91)   www.nvmusa.org
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 FEBRARY (VOL. 2, ISSUE 2)
+
+COVER: A BRIDGE TO THE FUTURE...
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+Learn C64 BASIC Programming: C64 BASIC Networking | AUTHOR: Chris Garrett (pg 06)
+Before the iPhone: The Promise and Paradox of the Apple Newton | AUTHOR: Jerry Bonner (pg 10)
+Controlling a Radio Shack Robot with a TI-99/4A | AUTHOR: Divarin (pg 12)
+In Memoriam: Honoring Stewart Cheifet | AUTHOR: Gazette Staff (pg 15)      [ of The Computer Chronicles ]
+The Long White Cased Color Computers | AUTHOR: Ian Mavric (pg 60)
+
+Hardware
+TeensyROM: Good things come in small purple packages | AUTHOR: Joe Ochwat (pg 16)
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 21)
+  Lemmings C64
+  Tony: Montezuma's Gold
+Bubble Bobble Lost Cave: A review of an all new version! | AUTHOR: Andrew Fisher (pg 24)
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 27)
+  Piracy Deluxe (1992)
+  Sci-Fi (1989)
+  Mister Bug (1991/1992)
+Games you probably missed: Games from the 90s and 2000s | AUTHOR: Ken Knight (pg 31)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 34)
+COMPUTE!'s GEOS Column: Modern Publishing in GEOS! | AUTHOR: Bruce Thomas (pg 35)
+Dialed Back: CBBS: The night the world logged in 48 years ago | AUTHOR: Rob Sherman (pg 37)
+  tacopronto.bbs.io:23
+  amis86.ddns.net:9000
+  bbs.deepskies.com:6400
+  bbs.iswix.com:6800
+  southernamis.ddns.net:23
+COMPUTE!'s Podcast Corner: Ep. 5: The Retrobits Podcast | AUTHOR: Brian P. Cox (pg 42)
+
+Columns (continued)
+The Atari Outpost: Character Set Graphics & Fun Sound Programs! | AUTHOR: Jerry White (pg 45)
+COMPUTE!'s FujiNet Report: Cross Platform Development | AUTHOR: Thomas Cherryhomes (pg 46)     
+MEGA65 Digest: Racing the Beam | AUTHOR: Dan Sanderson (pg 48)   [ IRQs and NMIs! ]
+Tandy Land: News, Events, and Products | AUTHOR: Ian Mavric (pg 58)
+
+Program Listings
+The Obsidian Spire: An RPG/Board Game for the C64 | AUTHOR: Edwin Nagle (pg 65)
+Block-Out!: A Dominoes Game for the C64 | AUTHOR: Don Bangert (pg 67)
+Rock Paper Scissors: A remake of a classic game for the TRS-80 | AUTHOR: Chad Cunnington (pg 70)
+C64 Network Game: An online word game in BASIC | AUTHOR: Chris Garrett (pg 76)
+CSETDEMO.BAS: An introduction to character set graphics | AUTHOR: Jerry White (pg 78)
+LOSTSPAC.BAS: BASIC Music Program for Atari 8-Bit | AUTHOR: Jerry White (pg 79)
+Robie Robot: Controlling a Radio Shack Robot with a TI-99 | AUTHOR: Divarin (pg 80)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 81)   (Mission 15 and 16)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 82)
+
+COMPUTE!'s Amiga Resource
+The Task of Zorro Part II: Amiga Cards Explored | AUTHOR: Paulee Bow (pg 84)
+From ASCII to Amiga: The enduring legacy of the Roguelike | AUTHOR: Marcus Albers (pg 87)
+
+
+BACK COVER:
+PCBWay Your Single Source for Circuit Excellence (www.pcbway.com)
+
+
+ADS AND INFO:
+Commodore (https://commodore.net) C64U  (inside front cover)
+mutinybbs.com:2300   (pg24)
+COMPUTE!'s Gazette accepting program (listing) submissions  (pg30)
+Retro Chip Tester Professional  (americanretro.shop) (pg44)
+LDV Levi's Digital Voyage (pg59)
+FutureVision Research (FVResearch.com/compute) (pg59)
+Unleash Your Tandy's Hidden Power! CoCoVGA, Pi Key, CoCoXSID (pg64)    (CoCo and MC-10)  retro@polylith.com
+Send Us Your Programs! (pg80)
+NVM National Videogame Museum (pg82)   www.nvmusa.org
+ANNOUCEMENT: VCF SW May 29-31, 2026  Westin DFW Airport  www.vcfsw.org  (pg90)
+ANNOUCEMENT: VCF SoCal Feb 14-15, 2026  Orange, CA   VCFSoCal.com  (inside back cover)
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2026 JANUARY (VOL. 2, ISSUE 1)
+
+COVER: An ULTIMATE Christmas!
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+An ULTIMATE Christmas: How the Commodore 64 Came Home for the Holidays (Cover) | AUTHOR: Gazette Staff (pg 06)
+Alternatives to C64 V2 BASIC | AUTHOR: Steve Lewis (pg 10)
+Learn C64 BASIC Programming: Space Lander Part III | AUTHOR: Chris Garrett (pg 18)
+The Curator's Gambit: The Retro Chip Tester Pro | AUTHOR: Edwin Nagle (pg 23)
+The Dawn of the Microcomputer: 50 Years of the MITS Altair | AUTHOR: David Greelish (pg 26)
+Type LOOK*: Scott Adams and the Birth of Interactive Storytelling | AUTHOR: Jerry Bonner (pg 29)
+In Memoriam: Honoring Ben Versteeg | AUTHOR: Gazette Staff (pg 33)   [ of ZX Spectrum community ]
+
+Games / Reviews
+The Gazette Wire: A selection of New and Upcoming Games | AUTHOR: David Simmons (pg 34)
+  Elite on Atari 8-bit  [ now also on Commander X16 as of July 2026 ]
+  Donut 80 (C64)
+  Egg Feud / Marshi N' Phoebe / The Last Pumpkin / Superstar Chefs
+  Halo Zero on the Amiga!
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 37)
+  Thomas the Tank Engine 2: The Race (1990)
+  Sooty & Sweep 2 (1990)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 42)
+COMPUTE!'s GEOS Column: Have your cake and print it too! | AUTHOR: Bruce Thomas (pg 43)
+Dialed Back: When the world went online | AUTHOR: Rob Sherman (pg 45)
+  bbs.dmine.net:24
+  nebbs.servehttp.com:9223
+  cottonwoodbbs.dydns.org:6502
+  bbs.8yo.biz:5150
+COMPUTE!'s Podcast Corner: Ep. 4: Commodore Chronicles | AUTHOR: Brian P. Cox (pg 49)
+
+Columns (continued)
+The Atari Outpost: Assembly Routines & Fun Sound Programs! | AUTHOR: Jerry White (pg 51)
+COMPUTE!'s FujiNet Report: Cross-Platform Development in C | AUTHOR: Thomas Cherryhomes (pg 53)  (FujiNet Battleship!)
+MEGA65 Digest: The Justified Ancients of Mu Mu | AUTHOR: Dan Sanderson (pg 54)
+Tandy Land: The Sweet Side of Serious Computing | AUTHOR: Ian Mavric (pg 62)
+The Tandy TRS-80 Model 2000: The Finest TRS-80 Ever? | AUTHOR: Ian Mavric (pg 64)
+
+Program Listings
+WORDY: A Word Guessing Game for the C64 | AUTHOR: Kyle W.T. Sherman (pg 67)
+MLX-111: A Machine Language Entry Utility for the Commodore 64 | AUTHOR: Unknown (pg 68)
+Automatic Proofreader: Utility for BASIC Program Entry C16/PLUS4.64/128 | AUTHOR: Unknown (pg 68)
+ASMMOVE.BAS: Handy Assembly Routines for Atari 8-Bit | AUTHOR: Jerry White (pg 74)
+ALLINFAM.BAS: BASIC Music Program for Atari 8-Bit | AUTHOR: Jerry White (pg 68)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 77)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 78)
+
+COMPUTE!'s Amiga Resource
+Digital Airwaves: How Amiga Transformed Professional Media | AUTHOR: Marcus Albers (pg 81)
+The Task of Zorro: Amiga Cards Explored | AUTHOR: Paulee Bow (pg 84)
+Amiga's Lemmings: A Classic Walk through Chaos | AUTHOR: Marcus Albers (pg 87)
+
+
+BACK COVER:
+PCBWay Full-Service Electronics Manufacturer (www.pcbway.com)
+
+
+ADS AND INFO:
+Commodore (https://commodore.net) C64U  (inside front cover)
+Retro Chip Tester Professional  (americanretro.shop) (pg22)  [ full description on the following page ]
+https://www.gamesthatwerent.com/gtw64/  (pg41)
+COMPUTE!'s Gazette accepting program submissions (pg41)   ( info@computesgazette.com )
+2600.network (pg48)
+Build the Bridge to the Modern Web: FujiNet (pg51)  ( fujinet.online )
+Unleash Your Tandy's Hidden Power! CoCoVGA, Pi Key, CoCoXSID (pg63)    (CoCo and MC-10)  retro@polylith.com
+FutureVision Research (FVResearch.com/compute) (pg63)
+Send Us Your Programs!   (pg76)  info@computesgazette.com
+6502 Programmer's Reference Mug  (pg76)  the6502mug.com
+COMPUTE!'s GAZETTE survey (pg76)  open until 01/31  www.computesgazette.com/2025-readers-survey
+NVM National Videogame Museum (pg78)   www.nvmusa.org
+LDV Levi's Digital Voyage (pg84)
+ANNOUCEMENT: VCF SoCal Feb 14-15, 2026  Orange, CA   VCFSoCal.com  (inside back cover)
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 DECEMBER (VOL. 1, ISSUE 6)
+
+COVER: The Architect of Adventures The Code That Built Our Worlds
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+The Architect of Adventures: Rebecca Heineman and the code that built our worlds (Cover) | AUTHOR: Gazette Staff (pg 06)
+COMMODORE 64 ULTIMATE: The Future we were Promised | AUTHOR: Edwin Nagle (pg 12)
+Learn C64 BASIC Programming: Space Lander Part II | AUTHOR: Chris Garrett (pg 18)
+The Pixel Resurrection: Preserving old software by recreating it | AUTHOR: Geoff Draper (pg 22)
+Cracking the PALM: The IBM 5100 Side Scroller in PALM* | AUTHOR: Steve Lewis (pg 26)    [ PALM = Put All Logic in Microcode, instruction set from 1972 ]
+The Made in Japan TRS-80 Model I | AUTHOR: Ian Mavric (pg 72)
+
+Games / Reviews
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 31)
+  HILL-19 (1988) / Gremlin's Butcher Hill
+  COVEN (1988)
+Commodore's Other Machines in 2025: PET/+4/C16/VIC-20 | AUTHOR: Andrew Fisher (pg 34)
+QUARX: A new game for the VIC-20 from The 8-BIT GUY! | AUTHOR: Jerry Bonner (pg 37)
+
+Columns
+COMPUTE!'s Commodore Corner: News and Updates | AUTHOR: Peri Fractic (pg 41)
+COMPUTE!'s GEOS Column: Build your GEOS Library | AUTHOR: Bruce Thomas (pg 43)
+Dialed Back: From 80s Casino BBS Doors to 2025 Retro Revival | AUTHOR: Rob Sherman (pg 46)
+  bbsclubhouse.ddns.net:1040
+  optical.c64bbs.nu:64128
+  absinthebbs.net:1940
+  wn2.wrgnbr.com:6405
+COMPUTE!'s Podcast Corner: Ep. 3: ANTIC The Atari 8-Bit Podcast | AUTHOR: Brian P. Cox (pg 51)
+The Atari Outpost: BASIC Password Manager & Fun Sound Programs! | AUTHOR: Jerry White (pg 55)
+
+Columns (continued)
+COMPUTE!'s FujiNet Report: Network Operating System | AUTHOR: Thomas Cherryhomes (pg 58)
+MEGA65 Digest: All about game controllers! | AUTHOR: Dan Sanderson (pg 61)
+Tandy Land: The Sweet Side of Serious Computing | AUTHOR: Ian Mavric (pg 59)
+
+Program Listings
+Jingle Bells: A BASIC Christmas song for the C64 | AUTHOR: Aaron McMahon (pg 76)
+Gift Drop: A Fantastic Christmas Game for the C64 | AUTHOR: Jay Green (pg 78)
+Mad Bad Trolls: A fun Christmas Game for the VIC-20 (3k Ram) | AUTHOR: Rainer Kappler (pg 82)
+BASIC Battle Royale: Test your Retro Hardware's Performance | AUTHOR: Richard Goedeken (pg 85)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 86)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 87)
+
+COMPUTE!'s Amiga Resource
+The AMIGA is dead: Long live the AMIGA! | AUTHOR: Denny Atkin (pg 90)
+More than Trackers: The True Legacy of AMIGA sound | AUTHOR: Paulee Bow (pg 95)
+Alien Breed: TheGEBS24 Reviews Alien Breed Special Edition | AUTHOR: Gemma aka TheGEBS24 (pg 97)
+
+Special
+2025 Reader Survey (pg 94)
+
+
+BACK COVER:
+PCBWay Full-Service Electronics Manufacturer (www.pcbway.com)
+
+
+ADS AND INFO:
+Commodore (https://commodore.net) C64U  (inside front cover)
+Retro Chip Tester Professional  (americanretro.shop)  (pg36)
+Retro Chip Tester Professional  (americanretro.shop)  (pg40)
+New Commodore 64 Ultimate ships with GEOS (commodore.net)  (pg45)
+Build the Bridge to the Modern Web: FujiNet (fujinet.online) (pg50)
+FutureVision Research (FVResearch.com/compute) (pg54)
+The 6502 Programmer's Reference Mug (pg77)
+LDV Levi's Digital Voyage (pg84)
+REMINDER: BASIC Battle Royale, send in your benchmark results  rbbr@fascinationsoftware.com  (pg85)
+NVM National Videogame Museum (pg87)   www.nvmusa.org
+COMPUTE!'s GAZETTE 2025 READER SURVEY (pg94)
+ANNOUCEMENT: VCF SoCal Feb 14-15, 2026  Orange, CA   VCFSoCal.com  (inside back cover)
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 NOVEMBER (VOL. 1, ISSUE 5)
+
+COVER: RETRO SHOPPER 8-BIT BUYERS GUIDE FOR THE HOLIDAY SEASON
+A look at a modern graphical user interface for the C64: C64OS
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+
+Features
+Retro Shopper: 8-Bit Buyers Guide for the Holidays (Cover) | AUTHOR: Edwin Nagle (pg 06)
+Every Byte is Sacred: The Gospel of DrMortalWombat | AUTHOR: Cliff Hall (pg 17)    [ author of oscar64 ]
+What is C64OS: Focus where it's needed | AUTHOR: Gregory Nacu (pg 20)   [ c64os.com/store ]
+SIDQuake: A technical deep-dive into C64 Audio Visualization | AUTHOR: Robert Troughton (pg 24)   [ sidquake.c64demo.com ]
+The Cabin BBS: From 80s Coder to Modern C64 SysOp | AUTHOR: Adam Lippman (pg 29)   [ "the digital cabin in the woods" ]
+
+Games / Reviews
+X-Pander 3 from Retro Innovations and Jim Brain | AUTHOR: Andrew Fisher (pg 31)
+Lost & Found: A selection of Games that Weren't | AUTHOR: Andrew Fisher (pg 33)
+  The Blues Brothers: Jokebox Adventure (1995)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 36)
+Learn Commodore 64 BASIC* Programming: Space Lander Part 1 | AUTHOR: Chris Garrett (pg 37)   [ "part one: coding a functional game in commodore BASIC" ]
+COMPUTE!'s GEOS Column: The continuing evolution of GEOS | AUTHOR: Bruce Thomas (pg 42)
+* [ note: page 43 ends up accidentally being a varied repeat of pg41 ]
+Dialed Back: From 80s Casino BBS Doors to 2025 Retro Revival | AUTHOR: Rob Sherman (pg 45)   [ aka AMIS southernamis@gmail.com ]
+  64life.net:1983
+  bbs-mousenet.dynip.online:8889
+  wordbbs.hopto.org:64128
+  mvbbs.dyndns.org:6900
+COMPUTE!'s Podcast Corner: Ep. 2: Retro Computing Roundtable | AUTHOR: Brian P. Cox (pg 50)
+The Atari Outpost: Programming Atari BASIC sound | AUTHOR: Jerry White (pg 52)
+COMPUTE!'s FujiNet Report: FujiNet Programming Series | AUTHOR: Thomas Cherryhomes (pg 55)
+Tandy Land: The Sweet Side of Serious Computing | AUTHOR: Ian Mavric (pg 59)
+MEGA Horizons (*MEGA65 Digest): Sprite Attack! | AUTHOR: Dan Sanderson (pg 61)
+
+Program Listings
+Trial of Nymeris: A Test of Short-Term Memory Game for the X16 | AUTHOR: Steve Lewis (pg 67)   [ see also: Zener ESP Remote Viewing Test ]
+C64 Sprite Editor: A C128 Style Sprite Editor for the C64 | AUTHOR: Jay Green (pg 72)
+C64 Space Lander: Part 1 of a 3-part BASIC programming series | AUTHOR: Chris Garrett (pg 94)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 77)
+Vintage Computer Festival: The Best in Computers | AUTHOR: Sellam Ismail (pg 78)
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 79)
+
+COMPUTE!'s Amiga Resource
+System Halted: Is the A1200 Project in Peril? | AUTHOR: Edwin Nagle (pg 82)
+AMIGA'S SOUL: Before Sound Blaster, There Was Paula | AUTHOR: Tom Schutler (pg 87)
+Dungeons of Daggorath: A port of the popular TRS80 game | AUTHOR: Jace Fuse (pg 91)   [ to the Amiga! ]
+Full Throttle Fun: A review of Lotus Turbo Challenge 2 | AUTHOR: Gemma*, TheGebs24 (pg 95)
+The Teenage Dirtbag and the Friend He Finally Met | AUTHOR: Jerry Bonner (pg 97)
+
+
+BACK COVER:
+Monotech PCs NuXT v2.0 (10MHz MicroATX Turbo XT)
+
+
+ADS AND INFO:
+RETRO SHOPPER - Amiga (pg6)                 38+ vendors
+RETRO SHOPPER - Atari (pg9)                 18+ vendors
+RETRO SHOPPER - Commodore (pg10)            27+ vendors
+RETRO SHOPPER - Tandy (pg11)                29+ vendors
+RETRO SHOPPER - PC XT/286/386/486 (pg14)    17+ vendors
+RETRO SHOPPER - Neo Retro (pg15)           ~19  options
+Lemon64 forum (lemon64.com) (pg32)
+P8UG (prog8 users group) (pg32) 
+CARLSEN ELECTRONICS (pg41)  
+FutureVision Research - FujiNet Devices (pg54)   FVResearch.com/compute
+COMPUTE!'s GAZETTE (pg66)
+Levi's DIGITAL VOYAGE (pg71)
+NVM National Videogame Museum (pg79)   www.nvmusa.org
+User Group Update  (pg80)
+NOTE: Blooper - pg83, 4th paragraph in letter is repeated twice
+CBMSTUFF.COM CRX: Commodore Retro Expo 2025 (NOV 14-16, 2025) www.crxevent.com  BIT-SCAPE   (pg99)
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 OCTOBER (VOL. 1, ISSUE 4)*    [physical issue was accidentally marked as VOL. 1, ISSUE 3]
+
+COVER: DEBUGGING A GHOST: The Dodleston Source Code.
+
+First Bytes
+Editor’s Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+Today in Retro History | AUTHOR: Gazette Staff (pg 07)
+
+Features
+Debugging a Ghost: The Dodleston Source Code (Cover) | AUTHOR: Edwin Nagle (pg 12)
+Beyond the Forbidden Forest: A Retro Horror Masterpiece | AUTHOR: TD Bauer (pg 20)
+*True Survival Horror: Project Firestart: An underrated classic thriller | AUTHOR: John Knight (pg 25)
+SCARE WAVES: Creating Terror on 8-Bit Platforms | AUTHOR: Paul Bow (pg 29)
+Creating Art with Koalas: The legacy of the Koala Pad | AUTHOR: Jerry Bonner (pg 34)
+Nobody: A fan’s journey into the retro-computing community | AUTHOR: Sean Mrtwo (pg 38)
+SIDQuake: A technical deep-dive into C64 Audio Visualization | AUTHOR: Robert Troughton (pg 40)
+
+Games / Reviews
+H.E.R.O. Is Back: A review of a modern remake of the classic | AUTHOR: Andrew Fisher (pg 73)
+Lost & Found: A selection of Games that Weren’t | AUTHOR: Andrew Fisher (pg 75)
+  Indiana Jones and the Last Crusade Adventure (C64) (2012)
+  Moonsweeper (VIC-20) (1983)
+C64 in the 90’s and 2000’s: Games you (probably) missed | AUTHOR: Ken Knight (pg 78)
+  1996: The Rebels
+  1999: Escape from New York
+  2004: Turrican 3
+  2005: Venus Express
+  2007: Kikstart C16
+
+Columns
+COMPUTE!’s Commodore Corner: News and updates | AUTHOR: Peri Fractic (pg 11)
+Dialed Back: Terminals, Then and now: The Programs (and People) Who Keep BBSing Alive* | AUTHOR: Rob Sherman (pg 44)  southernamis@gmail.com
+COMPUTE!’s Podcast Corner: Episode 1: Floppy Days | AUTHOR: Brian P. Cox (pg 49)
+Some Assembly Required: Let’s Learn 6502 Assembly! | AUTHOR: Gazette Staff (pg 52)
+COMPUTE!’s GEOS Column: The continuing evolution of GEOS | AUTHOR: Bruce Thomas (pg 56)
+The Atari Outpost: Programming Atari BASIC sound | AUTHOR: Jerry White (pg 58)
+COMPUTE!’s FujiNet Report: FujiNet Programming Series | AUTHOR: Thomas Cherryhomes (pg 61)
+*MEGA65 Digest: Fun with PETSCII! | AUTHOR: Dan Sanderson (pg 66)
+
+Program Listings
+Tunnel Run: A fast paced action game for the Commander X16 | AUTHOR: Steve Lewis (pg 82)
+A Halloween Treat: A fun Halloween demo for the C64 | AUTHOR: Roman Werner (pg 86)
+PETSCIIpede: The classic reimagined for the Commander X16 | AUTHOR: Jay Green (pg 88)
+Bigmouth Jack: A revisited childhood program for the VIC20 | AUTHOR: Jeff Salzman (pg 94)
+
+Community
+COMPUTE!’s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 81)
+Vintage Computer Festival: The Best in Computers | AUTHOR: Sellam Ismail (pg 96)
+COMPUTE!’s User Group Update | AUTHOR: Gazette Staff (pg 82)
+
+SPECIAL: 
+The Munsters Sing-Along! in 8-bit Atari BASIC | AUTHOR: Jerry White (pg 60)
+
+FujiNet report covers Moving Files With FujiNet (WebDAV, TNFS Server, SMB aka CIFS).
+
+
+BACK COVER:
+PCBWay Full-Service Electronics Manufacturer (www.pcbway.com) service@pcbway.com
+
+
+ADS AND INFO:
+cbmstuff.com (pg 6)
+retrodores.com (pg 10)
+AHCS Atlanta Historical Computing Society
+the6502mug.com (pg 24)
+Introducing COMPUTE!'s Gazette BBS: Searchlight BBS on a 486. (pg 24)
+  telnet://64life.net port 1983
+Carlsen Electronics: rcarlsen@tds.net (pg 28)
+portcommodore.com/rcarlsen
+CoCoVGA, pi key, CoCoXSID: retro@polylith.com (pg 33)
+www.yorecomputerstore.com
+Modern Terminal Programs catalog (pg 48)
+CG advertising james.nagle@computersgazette.com (pg 51)
+fujinet.online (pg 65)
+ZZAP!64 (pg 80)
+commanderx16.com (pg 92)
+SIDkick pico, RetroChip Tester (americanretro.shop) (pg 93)
+User Group Update (pg 98)
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 SEPTEMBER (VOL. 1, ISSUE 3)
+
+COVER: The Timeless Legacy of Tandy Computers
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+Today in Retro History | AUTHOR: Patrick Bass (pg 07)
+
+Features
+SepTANDY: The Timeless Legacy of Tandy Computers (Cover) | AUTHOR: Edwin Nagle (pg 12)
+A World in 20k: Programing the TRS-80 MC-10 | AUTHOR: Jim Gerrie (pg 18)
+GREAT SCOTT!: The 1.21 Jigawatt CoCo* | AUTHOR: Danniielle O’Connor (pg 20)
+Downpoly: Music from the TRS-80 and Orchestra 90 (w/ Joel Hilliard*) | AUTHOR: Emily Blythe Jones (pg 24)
+The Impossible Tomorrow: Where Love and Code Collide | AUTHOR: Jerry Bonner (pg 28)
+Memory Match: A multi-platform game in BASIC | AUTHOR: Steve Lewis (pg 31)
+Reviving The Code: A multi-platform game in BASIC | AUTHOR: TD Bauer* (pg 36)
+
+Games / Reviews
+Lost & Found: A selection of Games that Weren’t | AUTHOR: Andrew Fisher (pg 45)
+  Nogel Mansell World Championship (1993)
+  Dominion (1988)
+C64 in the 90’s and 2000’s: Games you (probably) missed | AUTHOR: Ken Knight (pg 49)
+  1991: Solar Jetman
+  1992: Daffy Duck - and the great paint caper
+  1993: Alien 3
+  1994: Slaterman
+  1995: Ikkiuchi
+  1996: James Fly
+
+Columns
+COMPUTE!’s Commodore Corner: News and updates from Commodore Corporation | AUTHOR: Peri Fractic (pg 11)
+Dialed Back: The Retro BBS Scene 2025+++ | AUTHOR: Rob Sherman (Amis) (pg 40)
+  microtownbbs.com:6400
+  basementbbs.ddns.net:9000
+  guardian.synchro.net:23
+  particlesbbs.dyndns.org:6400
+  cbbs.mitsaltair.com:8800
+Some Assembly Required: Let’s Learn 6502 Assembly! | AUTHOR: Gazette Staff (pg 52)
+The Atari Outpost: Programming Atari BASIC sound | AUTHOR: Jerry White (pg 56)
+COMPUTE!’s FujiNet Report: FujiNet Programming Series | AUTHOR: Thomas Cherryhomes (pg 59)
+MEGA Horizons: Disassembling Crossroads - Part Two* | AUTHOR: Dan Sanderson (pg 66)
+
+Program Listings
+Mindbusters: An MC-10 Conversion of the COMPUTE! Original | AUTHOR: Jim Gerrie (pg 76)
+Memory Match: Program Listings for CoCo, C64, and X16 | AUTHOR: Steve Lewis (pg 77)
+Snaker X16: The classic snake game for the X16 | AUTHOR: Jason Oakley (pg 80)
+
+Community
+COMPUTE!’s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 75)
+Vintage Computer Festival: The Best in Computers | AUTHOR: Sellam Ismail (NEXT MONTH AFTER VCFMW20)
+COMPUTE!’s User Group Update | AUTHOR: Gazette Staff (pg 82)
+
+
+BACK COVER:
+PCBWay Full-Service Electronics Manufacturer (www.pcbway.com) service@pcbway.com
+
+
+ADS AND INFO:
+cbmstuff.com (pg 6)
+commodoresecurity.com (pg 10)
+Carlsen Electronics: rcarlsen@tds.net (pg 10)
+CoCoVGA, pi key, CoCoXSID: retro@polylith.com (pg 17)
+www.yorecomputerstore.com
+the6502mug.com (pg 39)
+commanderx16.com / Attack of the PETSCII Robots (pg 44)
+Frank Gasking's The Games That Weren't 600pg book (pg 48)
+fujinet.online (pg 65)
+SIDkick pico, RetroChip Tester (americanretro.shop) (pg 74)
+CoCoFEST! scheduled April 24, 2026 (pg 76)
+Atari Repair Parts  (www.atarirepairparts.com) (pg 80)
+NVM national video game museum (www.nvmusa.org) (pg 82)
+User Group Update (pg 82)
+
+Sept. 1st mishap: primary and backup copies of the publishing files 
+accidentally got corrupted, so the entire issue had to be rapidly
+re-produced (causing a few mistakes as things got rushed).
+
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 AUGUST (VOL. 1, ISSUE 2)
+
+COVER: Robert Tinney The Man Who Painted the Future
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 04)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 05)
+Today in Retro History | AUTHOR: Patrick Bass (pg 06)
+
+Features
+Robert Tinney: The man who painted the future (Cover Story) | AUTHOR:  Edwin Nagle (pg 08)
+Commander X16 Origin Story: How it all began | AUTHOR: Steve Lewis (pg 14)
+Dialed Back: The Retro BBS Scene 2025+++ | AUTHOR: Rob Sherman (pg 19)
+Back to BASIC: Retro Computing's Role in Today's Classrooms | AUTHOR: Jerry Bonner (pg 22)
+Teaching Kids To Code: The Power of BASIC | AUTHOR: TD Bauer (pg 25)
+Teachers Pet: How the Commodore PET reshaped education | AUTHOR: John Knight (pg 29)
+Back from the Brink: Building a CMD RAMLink XL | AUTHOR: Patrick Bass (pg 38)
+
+Reviews
+Do you know Kung Fu?: All about the Kung Fu Flash cartridge for your C64 | AUTHOR: Andrew Fisher (pg 32)
+Commodore Power-Up: A trio of new games for the Commodore 64 reviewed! | AUTHOR: Andrew Fisher (pg 35)
+
+Columns
+COMPUTE!'s Commodore Corner: News and updates from Commodore Corporation | AUTHOR: Peri Fractic (pg 11)
+MEGA Horizons: Disassembling Crossroads - Part One | AUTHOR: Dan Sanderson (pg 44)
+Ask Ray Carlsen: Get help with your Commodore computer | AUTHOR: Ray Carlsen (pg 52)
+The Atari Output: Programming Atari BASIC sound | AUTHOR: Jerry White (pg 53)
+COMPUTE!'s FujiNet Report: FujiNet Programming Series | AUTHOR: Thomas Cherryhomes (pg 55)
+Texas Instruments Roundup: CREATING RLE Screens from XB | AUTHOR: Arto Heino (pg 62)
+Some Assembly Required: Let's Learn 6502 Assembly! | AUTHOR: Gazette Staff (pg 64)
+
+Programing Listings
+How to type in COMPUTE!'s Gazette Programs | AUTHOR: Gazette Staff (pg 68)
+Kodebreaker for the Commodore 64 | AUTHOR: Brad Van Horne* (pg 69)
+
+Community
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | AUTHOR: Gazette Staff (pg 73)
+Vintage Computer Festival: The Best in Computers | AUTHOR: Sellam Ismail (pg 75)  re: comput-a-tutor, LOKI
+COMPUTE!'s User Group Update | AUTHOR: Gazette Staff (pg 77)
+COMPUTE!'s Artist Spotlight | AUTHOR: Gazette Staff (pg 79)
+
+
+BACK COVER:
+PCBWay Full-Service Electronics Manufacturer (www.pcbway.com) service@pcbway.com
+
+
+ADS AND INFO:
+americanretro.shop and J&M Consulting  (pg 34)
+www.atarirepairparts.com  (pg 37)
+COMPUTE!'s ultimate challenge  (pg 40)
+www.commodoresecurity.com (pg 43)
+Some Helpful Links (pg 51)
+FVResearch.com/compute (FujiNet) (pg 61)
+www.yorecomputerstore.com (ye old retro electronic computer store) (pg 72)
+the6502mug.com  (pg 72)
+carlesen electronics (rcarlsen@tds.net  portcommodore.com/rcarlsen) (pg 76)
+www.demosplash.org (inside cover)
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+         1         2         3         4         5         6         7         8
+================================================================================
+
+2025 JULY (VOL. 1, ISSUE 1)
+
+COVER: COMMODORE ... IS BACK UNDER NEW (AND OLD) MANAGEMENT
+
+First Bytes
+Editor's Notes | AUTHOR: Edwin Nagle (pg 4)
+Letters to the Editor | AUTHOR: Edwin Nagle (pg 6)
+
+Features
+Commodore Is Back: Peri Fractic Reveals Bold Plan to Buy Commodore (Cover Story) | AUTHOR: Edwin Nagle (pg 7)
+Lessons from the Past: What Atari (and other?) Revivals Could Teach a New Commodore | AUTHOR: Jerry Bonner (pg 12)
+Pixels & Passion: How Commodore Shaped my Animation Career | AUTHOR: Chad Essley (pg 15)  (cartoonmonkey.com)
+The Pixel and the Pulse: How 8-bit computers forged a new era of digital art and music | AUTHOR: Patrick Bass (pg 19)
+COMPUTE!'s Guide to SidPlayer: The Enduring Musical Legacy of the Commodore 64 | AUTHOR: Andrew Fisher (pg 22)
+A *Conversation With Craig Chamberlain: A fascinating deep dive with the co-creator of SidPlayer | AUTHOR: Andrew Fisher and Edwin Nagle (pg 25)
+
+Reviews
+Low Carb Arcade Treats: A review of recent C64 games from LC-Games. | AUTHOR: Andrew Fisher (pg 29)
+
+Columns
+COMPUTE!'s FujiNet Report: Intro to FujiNet | AUTHOR: Thomas Cherryhomes (pg 31)
+MEGA Horizons: The first 10 years of the MEGA65 | AUTHOR: Dan Sanderson (pg 40)
+The Atari Output: Programming Atari BASIC sound | AUTHOR: Jerry White (pg 47)
+Texas Instruments Roundup: Programming graphics on the TI/99 (XB-DRAW/99) | AUTHOR: Arto Heino (pg 49)
+Ask Ray Carlsen: Get help with your Commodore computer | AUTHOR: Ray Carlsen (pg 54)
+
+Program Listings
+Meteor Defender X16: An action game for Commander X16! | AUTHOR: Steve Lewis (pg 55)
+Bouncer: A breakout style game for the Commander X16 | AUTHOR: Jason Oakley (pg 61)
+
+Community
+Vintage Computer Festival: The Best in Computers | Sellam Ismail (pg 62)
+COMPUTE!'s Micro Missions: BASIC Programming Challenges | Gazette Staff (pg 64)
+COMPUTE!'s User Group Update | Gazette Staff (pg 65)
+
+
+BACK COVER: 
+Boldy go. PassItOn.com (William Shatner)
+
+
+ADS AND INFO:
+First issue in 35 years!
+ISSN 3067-5782 / Online 3067-5790
+info@computesgazette.com
+www.pcbway.com (pg 11)
+www.yorecomputerstore.com  (pg 18)
+americanretro.shop and J&M Consulting  (pg 28)
+VCFSoCal.com (pg 35)
+FVResearch.com/compute (FujiNET) (pg 38)
+The Great MEGA65 Easter Egg Hunt Begins! (pg 39)
+www.atarirepairparts.com  (pg 46)
+YORE ye old restro electronic computer store: www.yorecomputerstore.com (pg 18, pg 53)
+carlesen electronics (rcarlsen@tds.net  portcommodore.com/rcarlsen) (pg 63)
+
+================================================================================
+ALTERNATIVE ASCII TITLES if anyone needs:
+
+ CCCCC   OOOOO  MM    MM PPPPPP  UU   UU TTTTTTT EEEEEEE !!!  '   sss      
+CC    C OO   OO MMM  MMM PP   PP UU   UU   TTT   EE      !!! ''' s 
+CC      OO   OO MM MM MM PPPPPP  UU   UU   TTT   EEEEE   !!! ''   sss
+CC    C OO   OO MM    MM PP      UU   UU   TTT   EE                  s 
+ CCCCC   OOOO0  MM    MM PP       UUUUU    TTT   EEEEEEE !!!      sss
+                                                                   
+  GGGG    AAA   ZZZZZ EEEEEEE TTTTTTT TTTTTTT EEEEEEE                 
+ GG  GG  AAAAA     ZZ EE        TTT     TTT   EE                      
+GG      AA   AA   ZZ  EEEEE     TTT     TTT   EEEEE                   
+GG  GGG AAAAAAA  ZZ   EE        TTT     TTT   EE                      
+ GGGGG  AA   AA ZZZZZ EEEEEEE   TTT     TTT   EEEEEEE           
+
+ ,-.  ,-.  .   , ;-.  .  . ,---. ,--. . p    
+/    /   \ |\ /| |  ) |  |   |   |    |      
+|    |   | | V | |-'  |  |   |   |-   |   ,-.
+\    \   / |   | |    |  |   |   |        `-.
+ `-'  `-'  '   ' '    `--`   '   `--' o   `-'
+                                             
+ ,-.  ,.  ,---, ,--. ,---. ,---. ,--.        
+/    /  \    /  |      |     |   |           
+| -. |--|   /   |-     |     |   |-          
+\  | |  |  /    |      |     |   |           
+ `-' '  ' '---' `--'   '     '   `--'        
+
+================================================================================
+DATES
+
+12    Jun 14      |  Jun 22        2026 / 90
+11    May 12      |  May 20        2026 / 90
+10    Apr 9       |  Apr 16        2026 / 78
+9     Mar 9       |  Mar 20        2026 / 90
+8     Feb 8       |  Feb 9         2026 / 90
+7     Jan 10      |  Jan 16        2026 / 90
+
+6     Dec 15      |  Dec 23        2025 / 98    (@ 2am!! but link was broken, correction sent at 10am same-day)
+5     Nov 11      |  Nov 21        2025 / 98
+4     Oct 8       |  Oct 16        2025 / 98
+3     Sep 10      |  Sep 16        2025 / 82
+2     Aug 6       |  Aug 15        2025 / 78
+1     Jul 8       |  Jul 12        2025 / 66     (digital version with password-protected link)
+      DIGITAL        PHYSICAL             PAGES  (not including back cover nor inside back cover, so actual pages is +2)
+ "is on its way!" | "is in the mail!"
+ "is On The Way!"   "Physical issues are on the way!"
+
+
+FOUNDER AND EDITOR-IN-CHIEF: Edwin (James) Nagle
+
+July 8th, 2025: James initial "We Did It!" e-mail as first issue goes to print.
+
+Thank You James for your courage in doing this.
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+================================================================================
+
+
+--,--'--{@
+
+For John.  I never met him, but James' VCF speech about him was very touching.
+https://www.youtube.com/watch?v=o19gcDIgUes
+And for Austin Alexander Nagle, who I did meet briefly.  
+I first got the tragic news on Sunday 03/29/2026.
+
